@@ -1,6 +1,6 @@
 // ============================================================
 // JotHai — config & constants
-// Color values mirror docs/design-system.md §2 (that file wins).
+// Color values mirror docs/design/design-system.md §2 (that file wins).
 // ============================================================
 
 export const LIFF_ID = "2010529543-LkVEFzhx";
