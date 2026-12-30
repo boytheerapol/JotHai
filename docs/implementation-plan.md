@@ -5,7 +5,7 @@
 > 👉 [`docs/superpowers/plans/2026-06-24-jothai-implementation.md`](superpowers/plans/2026-06-24-jothai-implementation.md)
 >
 > LINE expense tracker · Google Apps Script backend · Gemini Flash-Lite · Google Sheet store · LIFF dashboard
-> อ้างอิง: `CONTEXT.md`, `docs/adr/*`, `docs/design-notes.md`, `docs/diagrams/*`
+> อ้างอิง: `CONTEXT.md`, `docs/adr/*`, `docs/design/design-notes.md`, `docs/diagrams/*`
 
 ## TL;DR
 สร้างแบบ **incremental 8 phase** เริ่มจาก webhook ที่ echo ได้ก่อน แล้วค่อยเสียบ AI, save,
