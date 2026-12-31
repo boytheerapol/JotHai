@@ -5,11 +5,6 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/load-lessons.sh",
-            "description": "Inject tasks/lessons.md into context at session start"
-          },
-          {
-            "type": "command",
             "command": ".claude/hooks/load-project-docs.sh",
             "description": "Inject docs/PRD.md (Problem Statement + User Stories) into context at session start"
           }

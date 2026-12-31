@@ -10,7 +10,7 @@
 
 ### 0. Before starting
 
-- Read `tasks/lessons.md` (correction patterns) and `docs/PRD.md` (Problem Statement + User Stories). Claude Code injects both at session start; other agents open them themselves.
+- Read `tasks/lessons.md` (correction patterns) and `docs/PRD.md` (Problem Statement + User Stories). Claude Code loads both at session start; other agents open them themselves.
 - Before any visual change (LIFF page or Flex card), read `docs/design/design-system.md` (§2 color tokens, §9 surface checklist). **That file wins over code.**
 
 ### Branch Discipline
@@ -174,7 +174,7 @@ JotHai/                        ← GAS project root (open in Apps Script editor)
 ├── CONTEXT.md                 # Domain glossary (Entry, Receipt, Clarification, Category, etc.)
 ├── .github/workflows/secrets.yml  # gitleaks secret scan on every push and pull request
 ├── CLAUDE.md                  # Claude Code only: imports this file
-└── .claude/                   # SessionStart hooks: load-lessons, load-project-docs
+└── .claude/                   # SessionStart hook: load-project-docs
 ```
 
 **Google Sheet tabs** (bound to this Apps Script):
