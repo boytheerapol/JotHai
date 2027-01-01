@@ -36,10 +36,10 @@ Design spec additions: `docs/design-system.md` §7.11–§7.14
 - [x] Syntax check all 12 modules + `Code.gs` (node --check) → all pass
 
 ### Verification (manual — pending deploy)
-- [ ] Deploy `Code.gs` new version; hit `?api=overview` (has hashtag maps) + `?api=trend` (6 items)
-- [ ] Push frontend to GitHub Pages; open LIFF from Rich Menu inside LINE
-- [ ] ภาพรวม donut / หมวดหมู่ toggle+subtab / เทียบเดือน bars+avg / รายการ group+edit/delete/undo
-- [ ] Empty month → mascot; reduced-motion; month arrows re-fetch; Bangkok month boundaries
+- [x] Deploy `Code.gs` new version; hit `?api=overview` (has hashtag maps) + `?api=trend` (6 items)
+- [x] Push frontend to GitHub Pages; open LIFF from Rich Menu inside LINE
+- [x] ภาพรวม donut / หมวดหมู่ toggle+subtab / เทียบเดือน bars+avg / รายการ group+edit/delete/undo
+- [x] Empty month → mascot; reduced-motion; month arrows re-fetch; Bangkok month boundaries
 
 ## Review
 
